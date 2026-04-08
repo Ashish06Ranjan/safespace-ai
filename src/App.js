@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { ShieldAlert, MapPin } from 'lucide-react';
+import { ShieldAlert } from 'lucide-react';
 import SOSButton from './components/SOSButton';
 import VibeCheck from './components/VibeCheck';
 import ResultCard from './components/ResultCard';
